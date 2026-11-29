@@ -1,0 +1,9 @@
+{
+  "name": "is-it-ai-extension-dev",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "onnxruntime-web": "^1.31.1",
+    "puppeteer-core": "^25.19.0"
+  }
+}

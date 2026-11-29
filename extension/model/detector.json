@@ -1,0 +1,9 @@
+{
+  "step": 16500,
+  "backbone": "vit_small_patch16_dinov3.lvd1689m",
+  "score": "mean logit over all views (no mirroring)",
+  "model_threshold": 0.035,
+  "peak_threshold": 4.886,
+  "model_only_threshold": -0.132,
+  "calibrated_on": "development set, 1% false alarms in total"
+}

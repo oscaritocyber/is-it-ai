@@ -1,0 +1,485 @@
+{
+ "original": {
+  "ai_detected": {
+   "gpt_image_2.5_bigr": {
+    "n": 300,
+    "model_only": 0.9967,
+    "model_and_peak": 0.9967
+   },
+   "gpt_image_2.5_wonderlines": {
+    "n": 400,
+    "model_only": 1.0,
+    "model_and_peak": 1.0
+   },
+   "gpt_image_2.5_synthid": {
+    "n": 20,
+    "model_only": 0.9,
+    "model_and_peak": 0.9
+   },
+   "mnw_half_b_all": {
+    "n": 240,
+    "model_only": 0.6875,
+    "model_and_peak": 0.8708
+   },
+   "author_openai_tests": {
+    "n": 4,
+    "model_only": 1.0,
+    "model_and_peak": 1.0
+   },
+   "heldout_gallery_gpt_image_2": {
+    "n": 109,
+    "model_only": 0.9908,
+    "model_and_peak": 0.9908
+   },
+   "heldout_gallery_nano_banana_pro": {
+    "n": 87,
+    "model_only": 0.977,
+    "model_and_peak": 0.977
+   },
+   "heldout_midjourney": {
+    "n": 29,
+    "model_only": 1.0,
+    "model_and_peak": 1.0
+   },
+   "heldout_mllm": {
+    "n": 86,
+    "model_only": 0.8721,
+    "model_and_peak": 0.8721
+   },
+   "heldout_openfake_civitai": {
+    "n": 52,
+    "model_only": 1.0,
+    "model_and_peak": 1.0
+   },
+   "heldout_openfake_core": {
+    "n": 129,
+    "model_only": 0.8837,
+    "model_and_peak": 0.8682
+   },
+   "heldout_openfake_reddit": {
+    "n": 28,
+    "model_only": 0.9643,
+    "model_and_peak": 0.9643
+   },
+   "openfake_reddit_in_the_wild": {
+    "n": 387,
+    "model_only": 0.9587,
+    "model_and_peak": 0.9535
+   },
+   "wasit_original": {
+    "n": 128,
+    "model_only": 0.8672,
+    "model_and_peak": 0.8594
+   },
+   "wasit_instagram": {
+    "n": 128,
+    "model_only": 0.8672,
+    "model_and_peak": 0.8672
+   },
+   "wasit_reshared": {
+    "n": 128,
+    "model_only": 0.875,
+    "model_and_peak": 0.8672
+   },
+   "wasit_whatsapp": {
+    "n": 128,
+    "model_only": 0.8672,
+    "model_and_peak": 0.8672
+   },
+   "mnw_half_b_generated": {
+    "n": 123,
+    "model_only": 0.9675,
+    "model_and_peak": 0.9675
+   },
+   "mnw_half_b_inpainted": {
+    "n": 117,
+    "model_only": 0.3932,
+    "model_and_peak": 0.7692
+   }
+  },
+  "real_false_alarms": {
+   "phone_photos": {
+    "n": 500,
+    "model_only": 0.004,
+    "model_and_peak": 0.002
+   },
+   "author_galaxy_s21": {
+    "n": 200,
+    "model_only": 0.0,
+    "model_and_peak": 0.015
+   },
+   "gopro_sharp": {
+    "n": 100,
+    "model_only": 0.02,
+    "model_and_peak": 0.02
+   },
+   "author_whatsapp": {
+    "n": 9,
+    "model_only": 0.0,
+    "model_and_peak": 0.0
+   },
+   "vision_whatsapp_unseen_phones": {
+    "n": 300,
+    "model_only": 0.0,
+    "model_and_peak": 0.0
+   },
+   "heldout_web_photos": {
+    "n": 300,
+    "model_only": 0.02,
+    "model_and_peak": 0.0167
+   },
+   "heldout_art_and_screenshots": {
+    "n": 200,
+    "model_only": 0.005,
+    "model_and_peak": 0.005
+   },
+   "openfake_reddit_in_the_wild": {
+    "n": 294,
+    "model_only": 0.0748,
+    "model_and_peak": 0.0748
+   },
+   "wasit_original": {
+    "n": 240,
+    "model_only": 0.0458,
+    "model_and_peak": 0.05
+   },
+   "wasit_instagram": {
+    "n": 251,
+    "model_only": 0.0438,
+    "model_and_peak": 0.0398
+   },
+   "wasit_reshared": {
+    "n": 251,
+    "model_only": 0.0438,
+    "model_and_peak": 0.0359
+   },
+   "wasit_whatsapp": {
+    "n": 251,
+    "model_only": 0.0478,
+    "model_and_peak": 0.0359
+   }
+  }
+ },
+ "jpeg_q60": {
+  "ai_detected": {
+   "gpt_image_2.5_bigr": {
+    "n": 300,
+    "model_only": 0.9933,
+    "model_and_peak": 0.9933
+   },
+   "gpt_image_2.5_wonderlines": {
+    "n": 400,
+    "model_only": 1.0,
+    "model_and_peak": 1.0
+   },
+   "gpt_image_2.5_synthid": {
+    "n": 20,
+    "model_only": 0.9,
+    "model_and_peak": 0.9
+   },
+   "mnw_half_b_all": {
+    "n": 240,
+    "model_only": 0.65,
+    "model_and_peak": 0.6375
+   },
+   "author_openai_tests": {
+    "n": 4,
+    "model_only": 0.5,
+    "model_and_peak": 0.5
+   },
+   "heldout_gallery_gpt_image_2": {
+    "n": 109,
+    "model_only": 0.9908,
+    "model_and_peak": 0.9908
+   },
+   "heldout_gallery_nano_banana_pro": {
+    "n": 87,
+    "model_only": 0.977,
+    "model_and_peak": 0.977
+   },
+   "heldout_midjourney": {
+    "n": 29,
+    "model_only": 1.0,
+    "model_and_peak": 1.0
+   },
+   "heldout_mllm": {
+    "n": 86,
+    "model_only": 0.8721,
+    "model_and_peak": 0.8488
+   },
+   "heldout_openfake_civitai": {
+    "n": 52,
+    "model_only": 1.0,
+    "model_and_peak": 1.0
+   },
+   "heldout_openfake_core": {
+    "n": 129,
+    "model_only": 0.8295,
+    "model_and_peak": 0.8295
+   },
+   "heldout_openfake_reddit": {
+    "n": 28,
+    "model_only": 0.9643,
+    "model_and_peak": 0.9643
+   },
+   "openfake_reddit_in_the_wild": {
+    "n": 387,
+    "model_only": 0.9483,
+    "model_and_peak": 0.9432
+   },
+   "wasit_original": {
+    "n": 128,
+    "model_only": 0.8594,
+    "model_and_peak": 0.8594
+   },
+   "wasit_instagram": {
+    "n": 128,
+    "model_only": 0.8438,
+    "model_and_peak": 0.8438
+   },
+   "wasit_reshared": {
+    "n": 128,
+    "model_only": 0.7969,
+    "model_and_peak": 0.7812
+   },
+   "wasit_whatsapp": {
+    "n": 128,
+    "model_only": 0.8203,
+    "model_and_peak": 0.7969
+   },
+   "mnw_half_b_generated": {
+    "n": 123,
+    "model_only": 0.9675,
+    "model_and_peak": 0.9675
+   },
+   "mnw_half_b_inpainted": {
+    "n": 117,
+    "model_only": 0.3162,
+    "model_and_peak": 0.2906
+   }
+  },
+  "real_false_alarms": {
+   "phone_photos": {
+    "n": 500,
+    "model_only": 0.002,
+    "model_and_peak": 0.002
+   },
+   "author_galaxy_s21": {
+    "n": 200,
+    "model_only": 0.0,
+    "model_and_peak": 0.0
+   },
+   "gopro_sharp": {
+    "n": 100,
+    "model_only": 0.02,
+    "model_and_peak": 0.0
+   },
+   "author_whatsapp": {
+    "n": 9,
+    "model_only": 0.0,
+    "model_and_peak": 0.0
+   },
+   "vision_whatsapp_unseen_phones": {
+    "n": 300,
+    "model_only": 0.0,
+    "model_and_peak": 0.0
+   },
+   "heldout_web_photos": {
+    "n": 300,
+    "model_only": 0.03,
+    "model_and_peak": 0.03
+   },
+   "heldout_art_and_screenshots": {
+    "n": 200,
+    "model_only": 0.005,
+    "model_and_peak": 0.005
+   },
+   "openfake_reddit_in_the_wild": {
+    "n": 294,
+    "model_only": 0.051,
+    "model_and_peak": 0.0442
+   },
+   "wasit_original": {
+    "n": 240,
+    "model_only": 0.025,
+    "model_and_peak": 0.025
+   },
+   "wasit_instagram": {
+    "n": 251,
+    "model_only": 0.0239,
+    "model_and_peak": 0.0239
+   },
+   "wasit_reshared": {
+    "n": 251,
+    "model_only": 0.0159,
+    "model_and_peak": 0.0159
+   },
+   "wasit_whatsapp": {
+    "n": 251,
+    "model_only": 0.0279,
+    "model_and_peak": 0.0239
+   }
+  }
+ },
+ "short_side_512": {
+  "ai_detected": {
+   "gpt_image_2.5_bigr": {
+    "n": 300,
+    "model_only": 0.9933,
+    "model_and_peak": 0.9933
+   },
+   "gpt_image_2.5_wonderlines": {
+    "n": 400,
+    "model_only": 1.0,
+    "model_and_peak": 1.0
+   },
+   "gpt_image_2.5_synthid": {
+    "n": 20,
+    "model_only": 0.9,
+    "model_and_peak": 0.9
+   },
+   "mnw_half_b_all": {
+    "n": 240,
+    "model_only": 0.65,
+    "model_and_peak": 0.65
+   },
+   "author_openai_tests": {
+    "n": 4,
+    "model_only": 0.5,
+    "model_and_peak": 0.5
+   },
+   "heldout_gallery_gpt_image_2": {
+    "n": 109,
+    "model_only": 0.9908,
+    "model_and_peak": 0.9908
+   },
+   "heldout_gallery_nano_banana_pro": {
+    "n": 87,
+    "model_only": 0.977,
+    "model_and_peak": 0.977
+   },
+   "heldout_midjourney": {
+    "n": 29,
+    "model_only": 1.0,
+    "model_and_peak": 1.0
+   },
+   "heldout_mllm": {
+    "n": 86,
+    "model_only": 0.907,
+    "model_and_peak": 0.907
+   },
+   "heldout_openfake_civitai": {
+    "n": 52,
+    "model_only": 1.0,
+    "model_and_peak": 1.0
+   },
+   "heldout_openfake_core": {
+    "n": 129,
+    "model_only": 0.9225,
+    "model_and_peak": 0.907
+   },
+   "heldout_openfake_reddit": {
+    "n": 28,
+    "model_only": 0.9643,
+    "model_and_peak": 0.9643
+   },
+   "openfake_reddit_in_the_wild": {
+    "n": 387,
+    "model_only": 0.969,
+    "model_and_peak": 0.969
+   },
+   "wasit_original": {
+    "n": 128,
+    "model_only": 0.8594,
+    "model_and_peak": 0.8594
+   },
+   "wasit_instagram": {
+    "n": 128,
+    "model_only": 0.8672,
+    "model_and_peak": 0.8594
+   },
+   "wasit_reshared": {
+    "n": 128,
+    "model_only": 0.8672,
+    "model_and_peak": 0.8516
+   },
+   "wasit_whatsapp": {
+    "n": 128,
+    "model_only": 0.8672,
+    "model_and_peak": 0.8594
+   },
+   "mnw_half_b_generated": {
+    "n": 123,
+    "model_only": 0.9431,
+    "model_and_peak": 0.9431
+   },
+   "mnw_half_b_inpainted": {
+    "n": 117,
+    "model_only": 0.3419,
+    "model_and_peak": 0.3419
+   }
+  },
+  "real_false_alarms": {
+   "phone_photos": {
+    "n": 500,
+    "model_only": 0.004,
+    "model_and_peak": 0.004
+   },
+   "author_galaxy_s21": {
+    "n": 200,
+    "model_only": 0.0,
+    "model_and_peak": 0.0
+   },
+   "gopro_sharp": {
+    "n": 100,
+    "model_only": 0.02,
+    "model_and_peak": 0.02
+   },
+   "author_whatsapp": {
+    "n": 9,
+    "model_only": 0.0,
+    "model_and_peak": 0.0
+   },
+   "vision_whatsapp_unseen_phones": {
+    "n": 300,
+    "model_only": 0.0033,
+    "model_and_peak": 0.0033
+   },
+   "heldout_web_photos": {
+    "n": 300,
+    "model_only": 0.0233,
+    "model_and_peak": 0.0233
+   },
+   "heldout_art_and_screenshots": {
+    "n": 200,
+    "model_only": 0.015,
+    "model_and_peak": 0.015
+   },
+   "openfake_reddit_in_the_wild": {
+    "n": 294,
+    "model_only": 0.1327,
+    "model_and_peak": 0.1156
+   },
+   "wasit_original": {
+    "n": 240,
+    "model_only": 0.0667,
+    "model_and_peak": 0.0542
+   },
+   "wasit_instagram": {
+    "n": 251,
+    "model_only": 0.0438,
+    "model_and_peak": 0.0319
+   },
+   "wasit_reshared": {
+    "n": 251,
+    "model_only": 0.0398,
+    "model_and_peak": 0.0319
+   },
+   "wasit_whatsapp": {
+    "n": 251,
+    "model_only": 0.0359,
+    "model_and_peak": 0.0319
+   }
+  }
+ }
+}

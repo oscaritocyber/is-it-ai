@@ -1,0 +1,17 @@
+Is It AI?
+
+DISCLAIMER: our model is based on DINOv3 and the DINOv3 License applies to it. Non-commercial project.
+Copyright 2026 The Is It AI? authors
+Code licensed under the Apache License, Version 2.0 (see LICENSE).
+
+Model weights (extension/model/model.onnx, training/probe_head.pt) derive from DINOv3, Copyright Meta Platforms,
+Inc., and are covered by the DINOv3 License, not by Apache 2.0:
+https://ai.meta.com/resources/models-and-libraries/dinov3-license/
+A copy of that licence is in LICENSE-DINOv3.md.
+Built with DINOv3.
+
+extension/ort/ contains ONNX Runtime Web, Copyright Microsoft Corporation, MIT License:
+https://github.com/microsoft/onnxruntime/blob/main/LICENSE
+
+The picture shown in docs/screenshot.png is from the gpt-image-2.5 benchmark by Pavel Klinger
+(https://bigr.cz/gpt-image-2-5-benchmark/), CC BY 4.0, shown resized inside the extension window.

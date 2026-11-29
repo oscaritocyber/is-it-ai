@@ -1,0 +1,7 @@
+__pycache__/
+node_modules/
+data/
+runs/
+cache/
+training/checkpoint.pt
+*.pyc
